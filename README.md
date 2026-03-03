@@ -16,7 +16,7 @@
 ### 1. Clone & configure
 
 ```bash
-git clone https://github.com/your-org/quotation-ai.git
+git clone https://github.com/re-smeziane/quotation-ai.git
 cd quotation-ai
 cp .env.example .env
 # Edit .env — set LLM_PROVIDER, your API key, and API_KEYS
